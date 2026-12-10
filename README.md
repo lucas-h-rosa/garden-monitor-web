@@ -236,6 +236,7 @@ confirmar a entrega (ver `firmware/README.md`).
 - Repositório: <https://github.com/lucas-h-rosa/garden-monitor-web>
 - GitHub: <https://github.com/lucas-h-rosa>
 - LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
+- E-mail: contato.lucashrosa@gmail.com
 
 ---
 
