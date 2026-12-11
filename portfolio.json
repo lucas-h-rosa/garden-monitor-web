@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lucas-h-rosa/portfolio-web/main/docs/portfolio.schema.json",
+  "name": "Garden Monitor Web",
+  "group": "Robótica e IoT",
+  "tagline": "Monitoramento de horta com ESP8266, leituras de sensores, histórico e interface web.",
+  "problem": "Acompanhar as condições da horta e integrar sensores físicos a uma aplicação.",
+  "solution": "Next.js com Postgres e firmware ESP8266 enviando leituras de umidade, pH e clima.",
+  "detail": "Área administrativa e demonstração pública separadas; as alterações na demonstração ficam só no navegador.",
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "ESP8266"
+  ],
+  "demo": "https://garden-monitor-web.vercel.app/demo",
+  "featured": true,
+  "order": 1,
+  "image": "docs/cover.webp",
+  "imageAlt": "Painel do Garden Monitor Web com as plantas monitoradas, umidade do solo, pH e alertas."
+}
