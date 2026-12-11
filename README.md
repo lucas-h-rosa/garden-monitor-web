@@ -50,17 +50,18 @@ O Garden Monitor Web nasceu como uma SPA em React com dados simulados e foi rees
 
 ## 🧭 Sumário
 
-- [Arquitetura](#-arquitetura)
+- [Arquitetura](#️-arquitetura)
 - [Tecnologias](#-tecnologias)
 - [Regras de construção do projeto](#-regras-de-construção-do-projeto)
-- [Requisitos](#-requisitos)
+- [Requisitos](#️-requisitos)
 - [Instalação](#-instalação)
 - [Variáveis de Ambiente](#-variáveis-de-ambiente)
-- [Execução](#-execução)
+- [Execução](#️-execução)
 - [Endpoints Principais](#-endpoints-principais)
 - [Acesso: admin e demonstração](#-acesso-admin-e-demonstração)
 - [Hardware e Firmware](#-hardware-e-firmware)
-- [Autor](#-autor)
+- [Fluxo de branches](#-fluxo-de-branches)
+- [Autor](#‍-autor)
 - [Licença](#-licença)
 
 ---
@@ -243,3 +244,5 @@ confirmar a entrega (ver `firmware/README.md`).
 ## 📄 Licença
 
 Licenciado sob MIT. Sinta-se livre para usar, modificar e distribuir, mantendo o aviso de copyright e atribuindo crédito a Lucas Hochmann Rosa. Consulte [LICENSE](./LICENSE).
+
+---

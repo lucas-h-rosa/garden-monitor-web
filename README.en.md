@@ -20,7 +20,7 @@
 
 <p align="center"><a href="README.md">🇧🇷 Português</a> · 🇺🇸 English</p>
 
-> Garden monitoring platform powered by real IoT sensors - an ESP8266 hub publishes per-plant soil moisture and pH, plus garden-wide climate, straight into a Postgres database (Neon). 
+> Garden monitoring platform powered by real IoT sensors - an ESP8266 hub publishes per-plant soil moisture and pH, plus garden-wide climate, straight into a Postgres database (Neon).
 
 ---
 
@@ -50,17 +50,18 @@ Garden Monitor Web started as a React SPA with simulated data and was rewritten 
 
 ## 🧭 Table of Contents
 
-- [Architecture](#-architecture)
+- [Architecture](#️-architecture)
 - [Tech Stack](#-tech-stack)
 - [Project Ground Rules](#-project-ground-rules)
-- [Requirements](#-requirements)
+- [Requirements](#️-requirements)
 - [Installation](#-installation)
-- [Environment Configuration](#-environment-configuration)
-- [Usage](#-usage)
+- [Environment Variables](#-environment-variables)
+- [Usage](#️-usage)
 - [Main Endpoints](#-main-endpoints)
 - [Access: admin and demo](#-access-admin-and-demo)
 - [Hardware and Firmware](#-hardware-and-firmware)
-- [Author](#-author)
+- [Branch Flow](#-branch-flow)
+- [Author](#‍-author)
 - [License](#-license)
 
 ---
@@ -152,7 +153,7 @@ npm run db:seed      # creates the garden and example plants (garden_settings, p
 
 ---
 
-## 🔐 Environment Configuration
+## 🔐 Environment Variables
 
 | Variable | Required | Purpose |
 | --- | --- | --- |
@@ -243,3 +244,5 @@ to confirm delivery (see `firmware/README.md`).
 ## 📄 License
 
 Licensed under the MIT License. Feel free to use, modify, and distribute, provided you retain the copyright notice and give credit to Lucas Hochmann Rosa. See [LICENSE](./LICENSE).
+
+---
