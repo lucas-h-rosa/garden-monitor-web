@@ -35,8 +35,8 @@ async function main() {
         baseline_soil_moisture, baseline_ph
        )
        values
-        ('Alface', 'Lactuca sativa', 'Exemplo 1', '/images/lettuce.png', true, '2026-03-10', '2026-04-10', 60, 80, 6.0, 7.0, 16, 22, false, null, null, 40, 6.4),
-        ('Tomate', 'Solanum lycopersicum', 'Exemplo 2', '/images/tomato.png', true, '2026-03-10', '2026-05-15', 50, 70, 6.0, 6.8, 18, 27, true, 250, 12, 55, 6.4),
+        ('Alface', 'Lactuca sativa', 'Exemplo 1', '/images/lettuce.svg', true, '2026-03-10', '2026-04-10', 60, 80, 6.0, 7.0, 16, 22, false, null, null, 40, 6.4),
+        ('Tomate', 'Solanum lycopersicum', 'Exemplo 2', '/images/tomato.svg', true, '2026-03-10', '2026-05-15', 50, 70, 6.0, 6.8, 18, 27, true, 250, 12, 55, 6.4),
         ('Couve', 'Brassica oleracea', 'Exemplo 3', null, true, '2026-03-01', '2026-04-05', 60, 80, 6.0, 7.5, 15, 24, false, null, null, 65, 6.4)
        on conflict (slot) do update set name = excluded.name
        returning id, slot`,

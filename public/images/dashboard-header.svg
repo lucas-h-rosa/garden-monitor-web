@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Horta ao amanhecer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7e0f6"/><stop offset="1" stop-color="#eef9e6"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8e07a"/><stop offset="1" stop-color="#5fae3c"/></linearGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="#fff6b0"/><stop offset="1" stop-color="#ffe14d"/></radialGradient>
+  </defs>
+  <rect width="1536" height="400" fill="url(#sky)"/>
+  <circle cx="1210" cy="95" r="70" fill="#fff6b0" opacity=".45"/>
+  <circle cx="1210" cy="95" r="44" fill="url(#sun)"/>
+  <g fill="#fff" opacity=".85">
+    <ellipse cx="260" cy="90" rx="110" ry="30"/><ellipse cx="330" cy="76" rx="70" ry="28"/>
+    <ellipse cx="880" cy="60" rx="100" ry="26"/><ellipse cx="940" cy="48" rx="60" ry="24"/>
+    <ellipse cx="1380" cy="170" rx="90" ry="24"/>
+  </g>
+  <path d="M0 260C180 190 360 200 540 250C720 190 900 190 1080 245C1260 200 1400 210 1536 245V400H0Z" fill="#a9d98a"/>
+  <path d="M0 300C220 250 420 270 640 300C860 260 1100 270 1536 300V400H0Z" fill="url(#field)"/>
+  <g stroke="#3f8a2b" stroke-width="3" fill="none" opacity=".35">
+    <path d="M0 340H1536M0 372H1536"/>
+  </g>
+  <g fill="#3f9a3a" stroke="#2b7a2a" stroke-width="2">
+    <g transform="translate(220 320)"><path d="M0 0C-4-26-30-40-44-34C-34-12-14 0 0 0Z"/><path d="M0 0C4-26 30-40 44-34C34-12 14 0 0 0Z"/></g>
+    <g transform="translate(760 330)"><path d="M0 0C-4-26-30-40-44-34C-34-12-14 0 0 0Z"/><path d="M0 0C4-26 30-40 44-34C34-12 14 0 0 0Z"/></g>
+    <g transform="translate(1290 322)"><path d="M0 0C-4-26-30-40-44-34C-34-12-14 0 0 0Z"/><path d="M0 0C4-26 30-40 44-34C34-12 14 0 0 0Z"/></g>
+  </g>
+</svg>

@@ -64,7 +64,7 @@ export function DashboardPanel({ plants: plantsFromServer, summary: summaryFromS
         <div className="w-full h-32 rounded-2xl overflow-hidden shadow-sm border border-[#dee2e6] flex-shrink-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/dashboard-header.png"
+            src="/images/dashboard-header.svg"
             alt="Garden Monitor"
             className="w-full h-full object-cover"
             style={{ objectPosition: 'center 75%' }}

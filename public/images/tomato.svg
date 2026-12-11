@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Tomate">
+  <rect width="640" height="420" fill="#fdecea"/>
+  <ellipse cx="320" cy="372" rx="170" ry="22" fill="#d9a9a2" opacity=".6"/>
+  <path d="M320 80C200 80 120 160 130 255C140 340 230 385 320 385C410 385 500 340 510 255C520 160 440 80 320 80Z" fill="#e53935" stroke="#a52421" stroke-width="4"/>
+  <path d="M200 160C230 120 270 108 300 108" fill="none" stroke="#ff8a80" stroke-width="16" stroke-linecap="round" opacity=".7"/>
+  <g fill="#43a047" stroke="#1b5e20" stroke-width="3" stroke-linejoin="round">
+    <path d="M320 96L282 62L304 112L250 112L298 134L262 170L320 146L378 170L342 134L390 112L336 112L358 62Z"/>
+  </g>
+  <path d="M320 96C322 60 336 40 358 30" fill="none" stroke="#1b5e20" stroke-width="9" stroke-linecap="round"/>
+</svg>
